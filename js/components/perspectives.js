@@ -267,8 +267,8 @@ export function initializePerspectives() {
       return;
     }
 
-    // Show ALL blogs returned by Google Sheets
-    blogs = data.blogs;
+    // Show at most 10 blogs in the order returned by Google Sheets.
+    blogs = data.blogs.slice(0, 10);
 
     track.replaceChildren();
 
